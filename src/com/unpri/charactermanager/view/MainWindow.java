@@ -100,7 +100,7 @@ public class MainWindow extends JFrame {
             JPanel kartu = new JPanel();
             kartu.setLayout(new BoxLayout(kartu, BoxLayout.Y_AXIS));
 
-            // WARNA SESUAI ROLE
+            // WARNA KARTU SESUAI ROLE
             kartu.setBackground(
                     AppTheme.colorFor(character.getType())
             );
@@ -132,33 +132,30 @@ public class MainWindow extends JFrame {
             labelLevel.setFont(AppTheme.FONT_BODY);
             labelLevel.setForeground(AppTheme.TEXT_COLOR);
 
-            // MINI-CHALLENGE LEVEL MINIMAL 5
-            if (character.getLevel()
-                    >= AppTheme.HIGH_LEVEL_THRESHOLD) {
+            // MINI-CHALLENGE: LEVEL MINIMAL 5 BERWARNA EMAS DAN BOLD
+            if (character.getLevel() >= AppTheme.HIGH_LEVEL_THRESHOLD) {
 
                 labelNama.setForeground(AppTheme.GOLD);
-
                 labelNama.setFont(
                         AppTheme.FONT_SUBTITLE.deriveFont(Font.BOLD)
                 );
 
                 labelLevel.setForeground(AppTheme.GOLD);
-
                 labelLevel.setFont(
                         AppTheme.FONT_BODY.deriveFont(Font.BOLD)
                 );
             }
 
-            // PROPERTI TAMBAHAN 1: TOOLTIP
+            // PROPERTI TAMBAHAN 1: TOOLTIP HP DAN ATTACK
             kartu.setToolTipText(
                     "HP: " + character.getHitPoints()
                     + " | Attack: " + character.getAttack()
             );
 
-            // PROPERTI TAMBAHAN 2: HAND CURSOR
-            kartu.setCursor(
-                    Cursor.getPredefinedCursor(Cursor.HAND_CURSOR)
-            );
+            // PROPERTI TAMBAHAN 2: KARAKTER LEVEL 1 DINONAKTIFKAN
+            if (character.getLevel() == 1) {
+                kartu.setEnabled(false);
+            }
 
             kartu.add(labelNama);
             kartu.add(Box.createVerticalStrut(8));
