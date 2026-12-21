@@ -64,7 +64,7 @@ CharacterManager/
 
 Link Google Docs Analisis Desain dan Ekosistem Java:
 
-[https://1drv.ms/w/c/4c356e610a8583e8/IQCYKV18ixjgQq-jCjRQLIO0AUXyxPV9f9E_LFuFEZ5ZZJU?e=2h8mZE]
+[https://docs.google.com/document/d/1CuqTeY7JGyXHULGX2wSwZ3FnHt1UB6g4/edit?usp=sharing&ouid=105729337920230998544&rtpof=true&sd=true]
 
 ## Kesimpulan
 
