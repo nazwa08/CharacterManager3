@@ -34,7 +34,7 @@ Program ini menerapkan konsep Object-Oriented Programming (OOP), seperti encapsu
 
 Screenshot berikut menunjukkan hasil program ketika dijalankan melalui Terminal, termasuk pengujian tambah karakter, pencarian karakter, penolakan nama duplikat, perhitungan rata-rata level, pencarian berdasarkan tipe, dan fitur karakter terkuat.
 
-(![alt text](c:\Users\Nazwa Haqqi Nst\Downloads\output_tp5.png))
+(![Output Program TP5](screenshots/output_tp5.png))
 
 
 ## Struktur Folder Project
